@@ -22,6 +22,7 @@ struct ListedApp: Identifiable, Hashable {
         ListedApp(name: "Nightwatch", bundleID: "com.example.SkyWatch", repo: "Nightwatch"),
         ListedApp(name: "Spacebar", bundleID: "local.diskspace.app", repo: "Spacebar"),
         ListedApp(name: "Ticker Bar", bundleID: "local.tickerbar", repo: "TickerBar"),
+        ListedApp(name: "USB Activity", bundleID: "local.usbactivity", repo: "USBActivity"),
     ]
     /// Mizzle Bar itself, so that it can say when there is a newer one.
     static let itself = ListedApp(name: "Mizzle Bar", bundleID: "local.mizzlebar", repo: "MizzleBar")

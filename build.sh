@@ -11,7 +11,7 @@ APP_NAME="Mizzle Bar"
 EXEC_NAME="MizzleBar"
 BUNDLE_ID="local.mizzlebar"
 SOURCES=(Apps.swift BarModel.swift MizzleBarApp.swift)
-VERSION="1.0"
+VERSION="1.1"
 MIN_MACOS="13.0"
 ARCHS=(arm64 x86_64)
 
