@@ -22,6 +22,9 @@ check(page("http://github.com/someone/MizzleAudio/releases/tag/v9") == nil, "so 
 check(Set(ListedApp.all.map(\.bundleID)).count == ListedApp.all.count && Set(ListedApp.all.map(\.repo)).count == ListedApp.all.count, "no app is listed twice")
 check(ListedApp.all.map(\.name) == ListedApp.all.map(\.name).sorted(), "the list is in order")
 
+check(ListedApp.carriedOver(["local.name-fixer", "local.copydone"]) == ["local.mizzle-librarian", "local.copydone"], "a star on Name Fixer moves to Mizzle Librarian")
+check(ListedApp.became.values.allSatisfy { id in ListedApp.all.contains { $0.bundleID == id } }, "and that app is on the list")
+
 // Finding copies, in a temporary folder.
 let base = FileManager.default.temporaryDirectory.appendingPathComponent("mizzlebar-\(UUID().uuidString)")
 defer { try? FileManager.default.removeItem(at: base) }

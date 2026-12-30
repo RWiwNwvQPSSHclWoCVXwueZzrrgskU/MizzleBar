@@ -43,7 +43,7 @@ final class BarModel: ObservableObject {
                                   FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Applications")]
 
     private init() {
-        favourites = Set(store.stringArray(forKey: "favourites") ?? [])
+        favourites = ListedApp.carriedOver(store.stringArray(forKey: "favourites") ?? [])
         checksByItself = store.object(forKey: "checksByItself") as? Bool ?? true
         latest = store.dictionary(forKey: "latest") as? [String: String] ?? [:]
         checkedAt = store.object(forKey: "checkedAt") as? Date

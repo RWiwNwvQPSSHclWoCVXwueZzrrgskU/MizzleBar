@@ -16,14 +16,18 @@ struct ListedApp: Identifiable, Hashable {
         ListedApp(name: "Ice", bundleID: "local.private.twinlock", repo: "Ice"),
         ListedApp(name: "Minder", bundleID: "local.holdfast.app", repo: "Minder"),
         ListedApp(name: "Mizzle Audio", bundleID: "com.example.MizzleAudio", repo: "MizzleAudio"),
+        ListedApp(name: "Mizzle Librarian", bundleID: "local.mizzle-librarian", repo: "MizzleLibrarian"),
         ListedApp(name: "Mizzle Vault", bundleID: "com.example.Mizzle", repo: "MizzleVault"),
         ListedApp(name: "Mizzle Video", bundleID: "com.example.MizzleVideo", repo: "MizzleVideo"),
-        ListedApp(name: "Name Fixer", bundleID: "local.name-fixer", repo: "DriveNameFixer"),
         ListedApp(name: "Nightwatch", bundleID: "com.example.SkyWatch", repo: "Nightwatch"),
         ListedApp(name: "Spacebar", bundleID: "local.diskspace.app", repo: "Spacebar"),
         ListedApp(name: "Ticker Bar", bundleID: "local.tickerbar", repo: "TickerBar"),
         ListedApp(name: "USB Activity", bundleID: "local.usbactivity", repo: "USBActivity"),
     ]
+    /// Apps that became another one, so that a star given to the old one carries over.
+    static let became = ["local.name-fixer": "local.mizzle-librarian"]
+    static func carriedOver(_ stars: [String]) -> Set<String> { Set(stars.map { became[$0] ?? $0 }) }
+
     /// Mizzle Bar itself, so that it can say when there is a newer one.
     static let itself = ListedApp(name: "Mizzle Bar", bundleID: "local.mizzlebar", repo: "MizzleBar")
 }

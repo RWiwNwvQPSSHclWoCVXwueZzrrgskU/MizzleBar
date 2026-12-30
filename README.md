@@ -1,11 +1,11 @@
-## Mizzle Bar 1.1
+## Mizzle Bar 1.2
 
 A small app for your Mac's menu bar that opens and closes the other Mizzle apps and their friends, and says when there is
 a newer version on GitHub.
 
 ### What it does
 
-- Lists **Copy Done, External Check, Ice, Minder, Mizzle Audio, Mizzle Vault, Mizzle Video, Name Fixer, Nightwatch,
+- Lists **Copy Done, External Check, Ice, Minder, Mizzle Audio, Mizzle Librarian, Mizzle Vault, Mizzle Video, Nightwatch,
   Spacebar, Ticker Bar and USB Activity**. A green dot means the app is open.
 - **Click an app** to open it, or to bring it to the front.
 - **The cross** closes it. **Close All** closes every one that is open. Each app is asked to quit, the same as Command-Q, and
@@ -17,9 +17,10 @@ a newer version on GitHub.
 - Says so when the copy that is open **isn't the one in your Applications folder**.
 - Can open at login.
 
-### What's new in 1.1
+### What's new in 1.2
 
-- USB Activity is on the list.
+- Mizzle Librarian is on the list, in place of Name Fixer, which is now part of it. If you starred Name Fixer, the star
+  carries over.
 
 ### Going online
 
